@@ -1,0 +1,36 @@
+.img-portfolio {
+  width: 250px;
+}
+
+/* .navbar {
+  user-select: none;
+  -webkit-user-select: none;
+} */
+
+.navbar .nav-link {
+  cursor: pointer !important;
+  position: relative;
+  border-bottom: 2px solid transparent !important;
+  transition:
+    border-color 0.2s ease-in-out,
+    color 0.2s ease;
+}
+
+.navbar-nav:hover .nav-link.active {
+  border-bottom-color: transparent !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #e74bbd !important;
+  border-bottom: 2px solid #e74bbd !important;
+}
+
+.bg-dark {
+    background-color: #320f6c !important;
+}
+
+.btn-dark{
+    color: #11050d !important;
+    background-color: #e74bbd !important;
+}
